@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Планер — Almasbei Khagush</title>
+    <script>
+      (function () {
+        var loc = window.location;
+        var path = loc.pathname;
+        var last = path.split("/").pop() || "";
+        if (!path.endsWith("/") && last.indexOf(".") === -1) {
+          loc.replace(path + "/" + loc.search + loc.hash);
+        }
+      })();
+    </script>
+  </head>
+  <body style="font-family: sans-serif; background: #F7F5EF; color: #1B4332; padding: 24px;">
+    <p>Страница не найдена.</p>
+    <p><a href="/planner/">Открыть планер</a></p>
+  </body>
+</html>

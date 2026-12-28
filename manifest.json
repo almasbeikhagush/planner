@@ -1,0 +1,19 @@
+{
+  "name": "Планер — Almasbei Khagush",
+  "short_name": "Планер",
+  "description": "Личный планер Almasbei Khagush",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F5EF",
+  "theme_color": "#1B4332",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
